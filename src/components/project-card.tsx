@@ -16,6 +16,7 @@ interface Props {
   link?: string;
   image?: string;
   video?: string;
+  priority?: boolean;
   links?: readonly {
     icon: React.ReactNode;
     type: string;
@@ -33,6 +34,7 @@ export function ProjectCard({
   link,
   image,
   video,
+  priority = false,
   links,
   className,
 }: Props) {
@@ -51,7 +53,12 @@ export function ProjectCard({
           className="block"
         >
           {image ? (
-            <Safari url={href || link} imageSrc={image} alt={title} />
+            <Safari
+              url={href || link}
+              imageSrc={image}
+              alt={title}
+              priority={priority}
+            />
           ) : video ? (
             <video
               src={video}

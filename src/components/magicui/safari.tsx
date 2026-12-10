@@ -1,13 +1,21 @@
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 interface SafariProps {
   url?: string;
   imageSrc: string;
   alt?: string;
   className?: string;
+  priority?: boolean;
 }
 
-export function Safari({ url, imageSrc, alt, className }: SafariProps) {
+export function Safari({
+  url,
+  imageSrc,
+  alt,
+  className,
+  priority = false,
+}: SafariProps) {
   const display = (url || "")
     .replace(/^https?:\/\//, "")
     .replace(/\/$/, "");
@@ -29,12 +37,16 @@ export function Safari({ url, imageSrc, alt, className }: SafariProps) {
           {display}
         </div>
       </div>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={imageSrc}
-        alt={alt || ""}
-        className="block aspect-[16/10] w-full bg-background object-cover object-top"
-      />
+      <div className="relative aspect-[16/10] w-full bg-background">
+        <Image
+          src={imageSrc}
+          alt={alt || ""}
+          fill
+          sizes="(max-width: 639px) calc(100vw - 3rem), 388px"
+          priority={priority}
+          className="object-cover object-top"
+        />
+      </div>
     </div>
   );
 }

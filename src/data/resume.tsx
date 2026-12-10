@@ -11,7 +11,7 @@ export const DATA = {
     "I build production web apps and AI products in Karachi.",
   summary:
     "I'm **Muhammad Ukasha**, a full stack engineer in Karachi. I design the data model, write the APIs, build the UI, and run the deploys. When something breaks, I fix it.\n\nAt **Invenzee** I built [SoCal Truck Trade](https://socaltrucktrade.com) and other client work. Before that I was at **Brand Steps**, where I built sites like [Carlazbell](https://carlazbell.com). On my own I launched [Try Room](https://tryroom.tech) and [Denzif](https://denzif.com), and I also built [Food SaaS](https://foodsaas-frontend.vercel.app).\n\nI use **Cursor** day to day. I'm looking for an on-site Full Stack AI Engineer role in Karachi.",
-  avatarUrl: "/me.jpg",
+  avatarUrl: "/me.webp",
   skills: [
     { name: "TypeScript", image: "/skills/typescript.svg", invertOnDark: false },
     { name: "JavaScript", image: "/skills/javascript.svg", invertOnDark: false },
@@ -29,7 +29,7 @@ export const DATA = {
     { name: "Zod", image: "/skills/zod.svg", invertOnDark: false },
     { name: "Cursor", image: "/skills/cursor.svg", invertOnDark: true },
     { name: "OpenRouter", image: "/skills/openrouter.svg", invertOnDark: false },
-    { name: "LiveKit", image: "/skills/livekit.png", invertOnDark: false },
+    { name: "LiveKit", image: "/skills/livekit.webp", invertOnDark: false },
     { name: "WhatsApp API", image: "/skills/whatsapp.svg", invertOnDark: false },
     { name: "AWS S3", image: "/skills/amazons3.svg", invertOnDark: false },
     { name: "GitHub", image: "/skills/github.svg", invertOnDark: true },
@@ -131,7 +131,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/tryroom-hero.png",
+      image: "/projects/tryroom-hero.webp",
       video: "",
     },
     {
@@ -157,7 +157,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/denzif-hero.png",
+      image: "/projects/denzif-hero.webp",
       video: "",
     },
     {
@@ -193,7 +193,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "/projects/foodsaas-hero.jpg",
+      image: "/projects/foodsaas-hero.webp",
       video: "",
     },
     {
@@ -229,7 +229,7 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "/projects/socaltruck-hero.jpg",
+      image: "/projects/socaltruck-hero.webp",
       video: "",
     },
     {
@@ -247,7 +247,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/carlazbell-hero.png",
+      image: "/projects/carlazbell-hero.webp",
       video: "",
     },
   ],
