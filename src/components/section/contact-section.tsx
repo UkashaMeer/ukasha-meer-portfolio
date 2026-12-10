@@ -26,7 +26,21 @@ export default function ContactSection() {
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
           Let&apos;s build something amazing together. Send a message below, or
-          reach me on{" "}
+          reach me at{" "}
+          <Link
+            href={`mailto:${DATA.contact.email}`}
+            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+          >
+            {DATA.contact.email}
+          </Link>
+          ,{" "}
+          <Link
+            href={`tel:${DATA.contact.tel}`}
+            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
+          >
+            +92 316 8200581
+          </Link>
+          , or on{" "}
           <Link
             href={DATA.contact.social.LinkedIn.url}
             target="_blank"
