@@ -11,7 +11,7 @@ export const DATA = {
     "I build production web apps and AI products in Karachi.",
   summary:
     "I'm **Muhammad Ukasha**, a full stack engineer in Karachi. I design the data model, write the APIs, build the UI, and run the deploys. When something breaks, I fix it.\n\nAt **Invenzee** I built [SoCal Truck Trade](https://socaltrucktrade.com) and other client work. Before that I was at **Brand Steps**, where I built sites like [Carlazbell](https://carlazbell.com). On my own I launched [Try Room](https://tryroom.tech) and [Denzif](https://denzif.com), and I also built [Food SaaS](https://foodsaas-frontend.vercel.app).\n\nI use **Cursor** day to day. I'm looking for an on-site Full Stack AI Engineer role in Karachi.",
-  avatarUrl: "/me.webp",
+  avatarUrl: "/profile.webp",
   skills: [
     { name: "TypeScript", image: "/skills/typescript.svg", invertOnDark: false },
     { name: "JavaScript", image: "/skills/javascript.svg", invertOnDark: false },
@@ -73,7 +73,7 @@ export const DATA = {
       badges: ["On-site"],
       location: "Karachi, Pakistan",
       title: "Web Developer",
-      logoUrl: "",
+      logoUrl: "/companies/invenzee.webp",
       start: "May 2024",
       end: "Present",
       description:
@@ -85,7 +85,7 @@ export const DATA = {
       badges: [],
       location: "Karachi, Pakistan",
       title: "WordPress Developer",
-      logoUrl: "",
+      logoUrl: "/companies/brand-steps.webp",
       start: "Sep 2023",
       end: "Apr 2024",
       description:
