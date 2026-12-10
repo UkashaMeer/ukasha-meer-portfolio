@@ -68,12 +68,12 @@ export default function ContactForm() {
           name="message"
           required
           rows={4}
-          placeholder="Enter your ideas here"
+          placeholder="Your message"
           className="rounded-xl border border-border bg-background px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring resize-y min-h-24"
         />
       </label>
       <Button type="submit" disabled={status === "sending"} className="rounded-xl">
-        {status === "sending" ? "Sending..." : "Send me"}
+        {status === "sending" ? "Sending..." : "Send"}
       </Button>
       {status === "sent" && (
         <p className="text-sm text-center text-muted-foreground">

@@ -22,11 +22,10 @@ export default function ContactSection() {
       </div>
       <div className="relative flex flex-col items-center gap-6 text-center">
         <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-          Get in Touch
+          Want to talk?
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Let&apos;s build something amazing together. Send a message below, or
-          reach me at{" "}
+          Send a message below, or reach me at{" "}
           <Link
             href={`mailto:${DATA.contact.email}`}
             className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
