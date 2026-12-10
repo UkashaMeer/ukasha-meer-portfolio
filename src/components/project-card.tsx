@@ -1,29 +1,11 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 
+import { Safari } from "@/components/magicui/safari";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
 import Markdown from "react-markdown";
-
-function ProjectImage({ src, alt }: { src: string; alt: string }) {
-  const [imageError, setImageError] = useState(false);
-
-  if (!src || imageError) {
-    return <div className="w-full h-48 bg-muted" />;
-  }
-
-  return (
-    <img
-      src={src}
-      alt={alt}
-      className="w-full h-48 object-cover"
-      onError={() => setImageError(true)}
-    />
-  );
-}
 
 interface Props {
   title: string;
@@ -68,7 +50,9 @@ export function ProjectCard({
           rel="noopener noreferrer"
           className="block"
         >
-          {video ? (
+          {image ? (
+            <Safari url={href || link} imageSrc={image} alt={title} />
+          ) : video ? (
             <video
               src={video}
               autoPlay
@@ -77,14 +61,12 @@ export function ProjectCard({
               playsInline
               className="w-full h-48 object-cover"
             />
-          ) : image ? (
-            <ProjectImage src={image} alt={title} />
           ) : (
             <div className="w-full h-48 bg-muted" />
           )}
         </Link>
         {links && links.length > 0 && (
-          <div className="absolute top-2 right-2 flex flex-wrap gap-2">
+          <div className="absolute top-11 right-2 flex flex-wrap gap-2">
             {links.map((link, idx) => (
               <Link
                 href={link.href}
