@@ -1,8 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
+import Image from "next/image";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import ContactSection from "@/components/section/contact-section";
@@ -33,10 +33,16 @@ export default function Page() {
               />
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
-              <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} />
-                <AvatarFallback>{DATA.initials}</AvatarFallback>
-              </Avatar>
+              <div className="relative size-24 md:size-32 overflow-hidden border rounded-full shadow-lg ring-4 ring-muted">
+                <Image
+                  src={DATA.avatarUrl}
+                  alt={DATA.name}
+                  fill
+                  priority
+                  sizes="(min-width: 768px) 128px, 96px"
+                  className="object-cover"
+                />
+              </div>
             </BlurFade>
           </div>
         </div>
@@ -129,6 +135,10 @@ export default function Page() {
                     <img
                       src={skill.image}
                       alt=""
+                      width={16}
+                      height={16}
+                      loading="lazy"
+                      decoding="async"
                       className={`size-4 rounded-sm object-contain ${
                         "invertOnDark" in skill && skill.invertOnDark
                           ? "dark:invert"
