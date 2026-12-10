@@ -8,9 +8,9 @@ export const DATA = {
   location: "Karachi, Pakistan",
   locationLink: "https://www.google.com/maps/place/Karachi,+Pakistan",
   description:
-    "Full Stack AI Engineer in Karachi. I ship production SaaS from the database to deploy, and keep humans in control of the AI.",
+    "I build production web apps and AI products in Karachi.",
   summary:
-    "I'm **Muhammad Ukasha**, a full stack engineer in Karachi who owns the path from schema to production. I design the data model, write the APIs, ship the product UI, and run the deploys — then I stay on the hook for tests and incidents.\n\nI built [Try Room](https://tryroom.tech), an AI virtual try-on product for clothing stores on Shopify and WordPress, [Denzif](https://denzif.com), a multi-tenant dental clinic platform with AI voice, WhatsApp workflows, and an audit trail on sensitive actions, and [Food SaaS](https://foodsaas-frontend.vercel.app), a restaurant ordering platform with Stripe checkout, rider dispatch, and an admin dashboard. The AI products treat the model as a proposal, not a decision: quality checks before generation, and a human in the loop when it matters.\n\nMy daily driver is **Cursor**. I review agent output, keep the interesting work, and throw out the rest. At **Invenzee** I shipped [SoCal Truck Trade](https://socaltrucktrade.com), a live marketplace for buying and selling trucks in Southern California. Before this I built client sites at **Brand Steps**, including [Carlazbell](https://carlazbell.com). I'm looking for a hands-on Full Stack AI Engineer role in Karachi, on-site.",
+    "I'm **Muhammad Ukasha**, a full stack engineer in Karachi. I design the data model, write the APIs, build the UI, and run the deploys. When something breaks, I fix it.\n\nAt **Invenzee** I built [SoCal Truck Trade](https://socaltrucktrade.com) and other client work. Before that I was at **Brand Steps**, where I built sites like [Carlazbell](https://carlazbell.com). On my own I launched [Try Room](https://tryroom.tech) and [Denzif](https://denzif.com), and I also built [Food SaaS](https://foodsaas-frontend.vercel.app).\n\nI use **Cursor** day to day. I'm looking for an on-site Full Stack AI Engineer role in Karachi.",
   avatarUrl: "/me.jpg",
   skills: [
     { name: "TypeScript", image: "/skills/typescript.svg", invertOnDark: false },
@@ -77,7 +77,7 @@ export const DATA = {
       start: "May 2024",
       end: "Present",
       description:
-        "Ship production web applications and client sites, including SoCal Truck Trade — a live Southern California marketplace for buying and selling trucks, with listings, offers, chat, and admin. Collaborate with design, review implementation, and keep releases maintainable.",
+        "I build production web applications and client sites, including SoCal Truck Trade. I work with design, review the implementation, and keep releases maintainable.",
     },
     {
       company: "Brand Steps",
@@ -89,7 +89,7 @@ export const DATA = {
       start: "Sep 2023",
       end: "Apr 2024",
       description:
-        "Built and maintained business websites: plugins, responsive layout, mobile optimization, and ongoing client maintenance.",
+        "I built and maintained business websites, including plugins, responsive layout, mobile optimization, and ongoing client maintenance.",
     },
   ],
   education: [
@@ -109,7 +109,7 @@ export const DATA = {
       dates: "Featured",
       active: true,
       description:
-        "AI virtual try-on for clothing stores. Shoppers tap Try On on a product page, upload a photo, and see the garment on themselves. Live on Shopify and WordPress, with a merchant dashboard, usage billing, and a pose/quality check before generation.",
+        "Clothing stores on Shopify and WordPress use this so shoppers can tap Try On, upload a photo, and see the garment on themselves. I built the merchant dashboard and usage billing, plus a pose and quality check before generation, and photos auto-delete after 72 hours.",
       technologies: [
         "TypeScript",
         "React 19",
@@ -140,7 +140,7 @@ export const DATA = {
       dates: "Featured",
       active: true,
       description:
-        "Cloud software for US dental clinics: searchable patient records, appointments, treatments, USD billing, inventory, and WhatsApp reminders. AI voice on LiveKit plus clinic AI text assist via OpenRouter, with multi-tenant isolation and an audit trail on sensitive actions.",
+        "US dental clinics use this for searchable patient records, appointments, treatments, USD billing, inventory, and WhatsApp reminders. I added AI voice on LiveKit and text assist via OpenRouter, with multi-tenant isolation and an audit trail on sensitive actions.",
       technologies: [
         "Next.js",
         "React",
@@ -166,7 +166,7 @@ export const DATA = {
       dates: "Featured",
       active: true,
       description:
-        "Restaurant ordering platform with a public storefront, cart, Stripe checkout, rider dispatch, and an admin dashboard for menu, orders, and riders. Next.js frontend plus an Express/Mongo API with JWT auth, Cloudinary uploads, and Leaflet maps for delivery.",
+        "Restaurants use this to take orders from a public storefront with a cart and Stripe checkout. I built rider dispatch with Leaflet delivery maps and an admin dashboard for menu, orders, and riders.",
       technologies: [
         "Next.js",
         "React",
@@ -202,7 +202,7 @@ export const DATA = {
       dates: "Featured",
       active: true,
       description:
-        "Marketplace for buying and selling trucks in Southern California. Listings, offers, favorites, live chat, and admin — Next.js/TypeScript frontend with GSAP motion, backed by an Express API, MongoDB, Socket.IO, JWT, and Cloudinary.",
+        "People use this to buy and sell trucks in Southern California. Sellers can post a listing, and buyers can send an offer, save a favorite, or chat in real time, with an admin panel behind it.",
       technologies: [
         "Next.js",
         "TypeScript",
@@ -238,7 +238,7 @@ export const DATA = {
       dates: "Selected work",
       active: true,
       description:
-        "Real estate website for Carlazbell — listing-focused pages, modern design, and a clear inquiry path for property clients.",
+        "Real estate website for Carlazbell, with listing-focused pages for property clients. There's a clear inquiry path when someone wants to get in touch.",
       technologies: ["Web design", "Real estate", "Frontend"],
       links: [
         {
