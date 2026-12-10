@@ -1,15 +1,5 @@
 import { Icons } from "@/components/icons";
-import { Nodejs } from "@/components/ui/svgs/nodejs";
-import { Postgresql } from "@/components/ui/svgs/postgresql";
-import {
-  Cloud,
-  Database,
-  FileDownIcon,
-  HomeIcon,
-  Server,
-  Sparkles,
-  Wifi,
-} from "lucide-react";
+import { FileDownIcon, HomeIcon } from "lucide-react";
 
 export const DATA = {
   name: "Muhammad Ukasha",
@@ -18,26 +8,31 @@ export const DATA = {
   location: "Karachi, Pakistan",
   locationLink: "https://www.google.com/maps/place/Karachi,+Pakistan",
   description:
-    "Full stack engineer who ships production SaaS from database to deploy. Based in Karachi, Pakistan.",
+    "Full Stack AI Engineer in Karachi. I ship production SaaS from the database to deploy, and keep humans in control of the AI.",
   summary:
-    "I'm a **full stack engineer** in Karachi who ships production SaaS from database to deploy. I built [Try Room](https://tryroom.tech) and [Denzif](https://denzif.com) — products where AI proposes output and humans stay in control, with quality checks before generation and audit trails on sensitive actions. My daily driver is **Cursor**; I review agent output and own tests plus production deploys. Seeking a hands-on **Full Stack AI Engineer** role in Karachi, on-site.",
+    "I'm **Muhammad Ukasha**, a full stack engineer in Karachi who owns the path from schema to production. I design the data model, write the APIs, ship the product UI, and run the deploys — then I stay on the hook for tests and incidents.\n\nI built [Try Room](https://tryroom.tech), an AI virtual try-on product for clothing stores on Shopify and WordPress, and [Denzif](https://denzif.com), a multi-tenant dental clinic platform with AI voice, WhatsApp workflows, and an audit trail on sensitive actions. Both products treat AI as a proposal, not a decision: quality checks before generation, and a human in the loop when it matters.\n\nMy daily driver is **Cursor**. I review agent output, keep the interesting work, and throw out the rest. Before this I shipped client work at **Invenzee** and **Brand Steps**, including [Carlazbell](https://carlazbell.com). I'm looking for a hands-on Full Stack AI Engineer role in Karachi, on-site.",
   avatarUrl: "/me.jpg",
   skills: [
-    { name: "TypeScript", icon: Icons.typescript },
-    { name: "React", icon: Icons.react },
-    { name: "Next.js", icon: Icons.nextjs },
-    { name: "Node.js", icon: Nodejs },
-    { name: "PostgreSQL", icon: Postgresql },
-    { name: "Prisma", icon: Database },
-    { name: "MongoDB", icon: Database },
-    { name: "Redis", icon: Database },
-    { name: "Express", icon: Server },
-    { name: "Socket.IO", icon: Wifi },
-    { name: "Tailwind CSS", icon: Icons.tailwindcss },
-    { name: "Cursor", icon: Sparkles },
-    { name: "OpenRouter", icon: Icons.openai },
-    { name: "AWS S3", icon: Cloud },
-    { name: "GitHub", icon: Icons.github },
+    { name: "TypeScript", image: "/skills/typescript.svg", invertOnDark: false },
+    { name: "JavaScript", image: "/skills/javascript.svg", invertOnDark: false },
+    { name: "React", image: "/skills/react.svg", invertOnDark: false },
+    { name: "Next.js", image: "/skills/nextjs.svg", invertOnDark: true },
+    { name: "Node.js", image: "/skills/nodejs.svg", invertOnDark: false },
+    { name: "PostgreSQL", image: "/skills/postgresql.svg", invertOnDark: false },
+    { name: "Prisma", image: "/skills/prisma.svg", invertOnDark: true },
+    { name: "MongoDB", image: "/skills/mongodb.svg", invertOnDark: false },
+    { name: "Redis", image: "/skills/redis.svg", invertOnDark: false },
+    { name: "Express", image: "/skills/express.svg", invertOnDark: true },
+    { name: "Socket.IO", image: "/skills/socketio.svg", invertOnDark: true },
+    { name: "Tailwind CSS", image: "/skills/tailwindcss.svg", invertOnDark: false },
+    { name: "TanStack Query", image: "/skills/reactquery.svg", invertOnDark: false },
+    { name: "Zod", image: "/skills/zod.svg", invertOnDark: false },
+    { name: "Cursor", image: "/skills/cursor.svg", invertOnDark: true },
+    { name: "OpenRouter", image: "/skills/openrouter.svg", invertOnDark: false },
+    { name: "LiveKit", image: "/skills/livekit.png", invertOnDark: false },
+    { name: "WhatsApp API", image: "/skills/whatsapp.svg", invertOnDark: false },
+    { name: "AWS S3", image: "/skills/amazons3.svg", invertOnDark: false },
+    { name: "GitHub", image: "/skills/github.svg", invertOnDark: true },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -136,8 +131,8 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
-      video: "/videos/web_develop.mp4",
+      image: "/projects/tryroom-hero.png",
+      video: "",
     },
     {
       title: "Denzif",
@@ -162,8 +157,8 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
-      video: "/videos/interface_design.mp4",
+      image: "/projects/denzif-hero.png",
+      video: "",
     },
     {
       title: "Carlazbell",
@@ -180,8 +175,8 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
-      video: "/videos/solid_engineering.mp4",
+      image: "/projects/carlazbell-hero.png",
+      video: "",
     },
   ],
   hackathons: [] as {
